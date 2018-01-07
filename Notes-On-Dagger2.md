@@ -1,2 +1,2 @@
 * When to create a component?
--> If it's clear that a part has a different life cycle to another, then it will need to have a separate component for it. For example Application class a different life cycle than Activity class. So both of them need to have separate components for them. This rule also applies to Services and Fragments.
+> If it's clear that a part has a different life cycle to another, then it will need to have a separate component for it. For example Application class a different life cycle than Activity class. So both of them need to have separate components for them. This rule also applies to Services and Fragments.
